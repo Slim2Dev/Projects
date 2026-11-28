@@ -1,7 +1,5 @@
 #include <iostream>
 #include <vector>
-#include <cstdlib>
-#include <ctime>
 
 using namespace std;
 
@@ -31,7 +29,7 @@ class InsertionSort
                 while(j >= 0 and array[j] > insertedElement)
                 {
                     array[j+1] = array[j];
-                    j = j-1;
+                    j--;
                 }
                 array[j+1] = insertedElement;
             }
@@ -40,8 +38,6 @@ class InsertionSort
 
 int main()
 {
-    srand(time(NULL));
-
     InsertionSort s1;
     s1.printArray();
     s1.sortArray();
