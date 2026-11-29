@@ -1,6 +1,6 @@
 # Projects
 
-Welcome to my personal practice repository! Here are all of the small projects I made while learning to understand C++ and other development tools more deeply.
+Welcome to my personal practice repository! Here are the small projects I build while learning to understand programming languages, algorithms, and development tools more deeply.
 
 Each folder contains a self-contained mini-project with its own source code and documentation.
 
@@ -9,14 +9,15 @@ Each folder contains a self-contained mini-project with its own source code and 
 | Project | Description | Focus Areas |
 | :--- | :--- | :--- |
 | **[`bubble_sort`](./bubble_sort)** | Implementation and visualization of the Bubble Sort algorithm. | Sorting algorithms, array manipulation, visual presentation |
-| **[`snake`](./snake)** | Console-based Snake game featuring grid management and randomized item spawning. | Object-oriented programming (classes/structs), `std::vector`, 2D arrays |
-| **[`tictactoe`](./tictactoe)** | Classic console Tic-Tac-Toe game. | Game loops, win-condition logic, user input handling |
+| **[`insertion_sort`](./insertion_sort)** | Implementation and visual breakdown of the Insertion Sort algorithm. | Sorting algorithms, element shifting, loop bounds, visual presentation |
+
+> **Note:** Game-focused projects (`snake` and `tictactoe`) have been moved to my dedicated game-dev repository.
 
 ## Goals & Learning Focus
 
-* **C++ Fundamentals:** Strengthening knowledge of memory management, standard library containers (`std::vector`), object-oriented design, and control flow.
-* **Algorithms & Logic:** Translating classic games and sorting algorithms into clean, structured code.
-* **Developer Workflow:** Practicing version control with Git and GitHub, organizing multi-project repositories, and writing clear project documentation.
+- **Programming & C++ Fundamentals:** Strengthening knowledge of control flow, data structures, clean class structure, and standard library tools.
+- **Algorithms & Logic:** Breaking down sorting algorithms and core mechanics into clear, structured code.
+- **Developer Workflow:** Practicing version control with Git and GitHub, organizing multi-project repositories, and writing clear project documentation and visual guides.
 
 ## How to Run
 
