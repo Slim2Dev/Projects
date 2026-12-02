@@ -78,7 +78,7 @@ int main()
 
 # Visual presentation 
 
-*In progress*
+[Watch the animation directly](https://github.com/user-attachments/assets/e54896b4-a3a7-4807-ac9b-40d15f95b077)
 
 # Sources 
 
